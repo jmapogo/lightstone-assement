@@ -1,0 +1,14 @@
+C:\projects\Lightstone\LightstoneConsole\bin\Debug\net8.0\LightstoneConsole.dll
+C:\projects\Lightstone\LightstoneConsole\bin\Debug\net8.0\LightstoneConsole.exe
+C:\projects\Lightstone\LightstoneConsole\bin\Debug\net8.0\LightstoneConsole.deps.json
+C:\projects\Lightstone\LightstoneConsole\bin\Debug\net8.0\LightstoneConsole.runtimeconfig.json
+C:\projects\Lightstone\LightstoneConsole\obj\Debug\net8.0\LightstoneConsole.GeneratedMSBuildEditorConfig.editorconfig
+C:\projects\Lightstone\LightstoneConsole\obj\Debug\net8.0\LightstoneConsole.AssemblyInfoInputs.cache
+C:\projects\Lightstone\LightstoneConsole\obj\Debug\net8.0\LightstoneConsole.AssemblyInfo.cs
+C:\projects\Lightstone\LightstoneConsole\obj\Debug\net8.0\LightstoneConsole.csproj.CoreCompileInputs.cache
+C:\projects\Lightstone\LightstoneConsole\obj\Debug\net8.0\LightstoneConsole.dll
+C:\projects\Lightstone\LightstoneConsole\obj\Debug\net8.0\refint\LightstoneConsole.dll
+C:\projects\Lightstone\LightstoneConsole\obj\Debug\net8.0\LightstoneConsole.pdb
+C:\projects\Lightstone\LightstoneConsole\obj\Debug\net8.0\LightstoneConsole.genruntimeconfig.cache
+c:\Projects\Lightstone\LightstoneConsole\bin\Debug\net8.0\LightstoneConsole.pdb
+c:\Projects\Lightstone\LightstoneConsole\obj\Debug\net8.0\ref\LightstoneConsole.dll
